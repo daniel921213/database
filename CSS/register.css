@@ -1,0 +1,202 @@
+.container
+{
+    width: 100%;
+}
+.register-box
+{
+    position: relative;
+	height: 800px;
+	width: 800px;
+	top: 50px;
+	margin: 0 auto;
+	z-index: 99999;
+    background:rgba(239, 219, 200, 0.843);
+	/* background:rgba(117, 140, 155, 0.226); */
+	/* border: 7px solid #ccc; */
+}
+.title-box
+{
+    position: absolute;
+    width: 300px;
+    height: 50px;
+    margin-left: 250px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 800;
+    color: rgb(172, 118, 42);
+    /* color: rgb(42, 42, 172); */
+    line-height: 50px;
+}
+.username-box
+{
+    position: absolute;
+    width: 420px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 100px;
+    margin-left: 220px;
+    font-weight: 700;
+}
+.username-input
+{
+    display: inline-block;
+    margin-left: 49px;
+}
+#username
+{
+    height: 35px;
+    width: 290px;
+    border: 2px solid rgb(114, 85, 70);
+    padding: 5px;
+    border-radius: 5px;
+}
+.id-box
+{
+    position: absolute;
+    width: 420px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 180px;
+    margin-left: 220px;
+    font-weight: 700;
+}
+.id-input
+{
+    display: inline-block;
+    margin-left: 50px;
+}
+#id
+{
+    height: 35px;
+    width: 290px;
+    border: 2px solid rgb(114, 85, 70);
+    border-radius: 5px;
+    margin-right: 50px;
+}
+.password-box
+{
+    position: absolute;
+    width: 420px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 260px;
+    margin-left: 220px;
+    font-weight: 700;
+}
+.password-input
+{
+    display: inline-block;
+    margin-left: 49px;
+}
+#password
+{
+    height: 35px;
+    width: 290px;
+    border: 2px solid rgb(114, 85, 70);
+    border-radius: 5px;
+}
+.repassword-box
+{
+    position: absolute;
+    width: 420px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 340px;
+    margin-left: 220px;
+    font-weight: 700;
+}
+.repassword-input
+{
+    display: inline-block;
+    margin-left: 49px;
+}
+#repassword
+{
+    height: 35px;
+    width: 290px;
+    border: 2px solid rgb(114, 85, 70);
+    border-radius: 5px;
+}
+.phone-box
+{
+    position: absolute;
+    width: 420px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 420px;
+    margin-left: 220px;
+    font-weight: 700;
+}
+.phone-input
+{
+    display: inline-block;
+    margin-left: 49px;
+}
+#phone
+{
+    height: 35px;
+    width: 290px;
+    border: 2px solid rgb(114, 85, 70);
+    border-radius: 5px;
+}
+.address-box
+{
+    position: absolute;
+    width: 420px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 500px;
+    margin-left: 220px;
+    font-weight: 700;
+}
+.address-input
+{
+    display: inline-block;
+    margin-left: 50px;
+}
+#address
+{
+    height: 35px;
+    width: 290px;
+    border: 2px solid rgb(114, 85, 70);
+    border-radius: 5px;
+    margin-right: 50px;
+}
+.submit
+{
+    position: absolute;
+    width: 80px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 650px;
+    margin-left: 370px;
+    border-radius: 5px;
+}
+button
+{
+    display: inline-block;
+    width: 80px;
+    height: 40px;
+    border-radius: 5px;
+    background: navajowhite;
+}
+
+.container button:hover {
+    background: rgba(221, 165, 44, 0.7);
+}
+
+.login
+{
+    position: absolute;
+    width: 200px;
+    height: 20px;
+    margin-top: 720px;
+    margin-left: 320px;
+}
+
+body {
+    font-family: Arial, 'LiHei Pro', "微軟正黑體", sans-serif;
+    margin: 0;
+    background-color: rgba(242, 219, 178, 0.4);
+}

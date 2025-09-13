@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Login</title>
+        <link rel="stylesheet" href="CSS/login.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="login-box">
+                <div class="title-box">
+                    <span>Login</span>
+                </div>
+                <form action="checkLogin.php" method="post">
+                    <div class="id-box">
+                        <span class="require">*</span>
+                        <label for="id">ID</label>
+                        <div class="id-input">
+                            <input type="id" id="id" name="id" placeholder="請輸入id"/>
+                        </div>
+                    </div>
+                    <div class="password-box">
+                        <span class="require">*</span>
+                        <label for="password">Password</label>
+                        <div class="password-input">
+                            <input type="password" id="password" name="password" placeholder="請輸入密碼"/>
+                        </div>
+                    </div>
+                    <button>登入</button>
+                    <a href="register.php">註冊</a>
+                </form>
+            </div>
+        </div>
+       
+
+    </body>
+</html>

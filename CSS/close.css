@@ -1,0 +1,108 @@
+.container
+{
+    width: 100%;
+}
+.delete-box
+{
+    position: relative;
+	height: 450px;
+	width: 800px;
+	top: 50px;
+	margin: 0 auto;
+	z-index: 99999;
+	/* background:rgba(117, 140, 155, 0.226); */
+    background:rgba(239, 219, 200, 0.843);
+	border: 7px solid #ccc;
+}
+.title-box
+{
+    position: absolute;
+    width: 400px;
+    height: 50px;
+    margin-left: 200px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 800;
+    /* color: rgb(42, 42, 172); */
+    color: rgb(172, 118, 42);
+    line-height: 50px;
+}
+.ID-box
+{
+    position: absolute;
+    width: 420px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 100px;
+    margin-left: 220px;
+    font-weight: 700;
+}
+.ID-input
+{
+    display: inline-block;
+    margin-left: 52;
+}
+#ID
+{
+    height: 35px;
+    width: 290px;
+    border: 2px solid rgb(114, 85, 70);
+    border-radius: 5px;
+    margin-right: 50px;
+    
+}
+.password-box
+{
+    position: absolute;
+    width: 420px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 180px;
+    margin-left: 220px;
+    font-weight: 700;
+}
+.password-input
+{
+    display: inline-block;
+    margin-left: 49px;
+    
+}
+#password
+{
+    height: 35px;
+    width: 290px;
+    border: 2px solid rgb(114, 85, 70);
+    border-radius: 5px;
+}
+button
+{
+    display: inline-block;
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    background: navajowhite;
+    margin-top: 350px;
+    margin-left: 360px;
+}
+
+a{
+    display: block;
+    text-decoration: none;
+    margin-left: 395px;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: rgba(221, 165, 44, 0.7);
+}
+body {
+    font-family: Arial, 'LiHei Pro', "微軟正黑體", sans-serif;
+    margin: 0;
+    /* background-color: rgba(178, 217, 242, 0.4); */
+    background-color: rgba(242, 219, 178, 0.4);
+}
+
+button {
+    font-family: Arial, 'LiHei Pro', "微軟正黑體", sans-serif;
+}

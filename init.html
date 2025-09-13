@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>資料庫初始化</title>
+</head>
+<body>
+    <h1>正在建立資料庫...</h1>
+    <p id="status">準備開始...</p>
+    
+    <script>
+        // 先建立資料表
+        fetch('createtable.php?stock=["1","測試商品","","100","clothing","測試","1"]')
+        .then(() => {
+            document.getElementById('status').innerHTML = '資料表建立完成，開始插入商品...';
+            return loadProducts();
+        });
+        
+        function loadProducts() {
+            // 這裡直接貼上你的商品資料
+            const ClothingInfos = [
+                [1, "進擊的巨人聯名系列", "https://www.uniqlo.com/tw/hmall/test/u0000000017458/main/first/561/1.jpg", 390, "clothing","男生長袖",666], 
+                [2, "男裝 法蘭絨格紋襯衫(長袖", "https://www.uniqlo.com/tw/hmall/test/u0000000017042/main/first/561/1.jpg", 790,"clothing", "男生長袖",10],
+                // ... 把其他商品也貼上
+            ];
+            
+            let completed = 0;
+            ClothingInfos.forEach((product, index) => {
+                setTimeout(() => {
+                    fetch('createtable.php?stock=' + JSON.stringify(product))
+                    .then(() => {
+                        completed++;
+                        document.getElementById('status').innerHTML = `已完成 ${completed}/${ClothingInfos.length} 個商品`;
+                        if (completed === ClothingInfos.length) {
+                            document.getElementById('status').innerHTML = '✅ 資料庫初始化完成！';
+                        }
+                    });
+                }, index * 100); // 每100ms執行一個，避免太快
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+.H
+{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    
+    height:100px;
+    /*background:lightskyblue;*/
+    background:rgba(239, 219, 200, 0.843);
+
+}
+.flex-item
+{
+  
+    text-align:center;
+    border-radius:20px;
+    /*background-color:lightblue;*/
+    background:rgba(239, 219, 200, 0.843);
+    height:30px;
+    width:100px;
+}
+.flex-item a
+{
+  line-height:30px;
+  text-decoration:none;
+}
+.navbar
+{
+  height:75px;
+  background:rgb(225, 169, 65);
+}
+.section
+{
+  margin:75px 100px;
+  background:white;
+}
+
+.wrap
+{
+  display:flex;
+  flex-wrap: wrap; 
+  justify-content:space-between;
+  align-content: space-between;
+}
+.aa
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+  margin-bottom: 5px;
+}
+.bb
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.cc
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.dd
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.ee
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+  margin-bottom: 5px;
+}
+.ff
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.gg
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.hh
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+  margin-bottom: 5px;
+}
+.ii
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.jj
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.kk
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.ll
+{
+  height:300px;
+  width:300px;
+  border: 2px solid black;
+}
+.footer
+{
+  height:100px;
+  background:black;
+}
+
+
+button {
+  font-family: Arial, 'LiHei Pro', "微軟正黑體", sans-serif;
+}

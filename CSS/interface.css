@@ -1,0 +1,101 @@
+.H
+{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100px;
+    background:gray;
+    
+}
+.flex-item
+{
+    text-align:center;
+    border-radius:20px;
+    background-color:rgb(0, 0, 0);
+    height:30px;
+    width:100px;
+}
+.flex-item a
+{
+  color: aliceblue;
+  line-height:30px;
+  text-decoration:none;
+}
+.navbar
+{
+  height:75px;
+  
+}
+.section
+{
+  margin: 10px 150px;
+  background:rgba(231, 126, 7, 0.397);
+}
+
+.wrap
+{
+  display: inline-block;
+}
+.B
+{
+  height:400px;
+  width:300px;
+  border: 1px solid orange;
+  margin-bottom: 10px;
+  margin-left: 450px;
+  margin-top: 10px;
+}
+.C
+{
+  height:400px;
+  width:300px;
+  border: 1px solid orange;
+  margin-left: 450px;
+  margin-bottom: 10px;
+}
+.footer
+{
+  display: block;
+  height:100px;
+  background:gray;
+  padding: 10px;
+}
+.D
+{
+  margin-left: 720px;
+  margin-top: 22px;
+}
+.side_left
+{
+  width: 120px;
+  
+  text-align: center;
+  float: left;
+}
+.side_right
+{
+  width: 120px;
+  
+  text-align: center;
+  float: right;
+}
+.E
+{
+  margin-top: -700px;
+}
+.F
+{
+  margin-top: -700px;
+}
+
+#search-engine {
+  display: flex;
+  height:50px;
+  margin-top: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  font-family: Arial, 'LiHei Pro', "微軟正黑體", sans-serif;
+}
